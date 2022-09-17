@@ -29,7 +29,13 @@ Press `Enter` to start character generation and to get the popup box if you want
 
 You will quickly notice that Arisen is not the Skyrim that you once knew, and in conjunction with the frameworks above, many mods are used to improve upon the Combat experience.
  - [Valhalla Combat](https://www.nexusmods.com/skyrimspecialedition/mods/64741) is the main combat mod of the list and is responsible for features like timed blocking, projectile parrying, the stamina management system, and much more. Many of these features can be tweaked via the MCM menu.
-     - **Key mechanics to note**: Blocking now costs Stamina until depleted, Blocking Projectiles (spells & arrows) costs Magicka, Raising your sword or shield within 0.3 seconds of being hit will engage a Timed Block and within 0.15 seconds of being hit will engage a Perfect Timed Block.
+     - **Key mechanics to note**:  
+         - **Exhaustion** is a new system in Valhalla, when your stamina reaches 0 you will enter a phase of exhaustion in which melee attacks deal 50% less damage until Stamina is fully regenerated. Successful light attacks regenertate stamina, light attacks that fail to hit an actor will instead **drain** stamina.  
+         - Blocking now costs Stamina, once an actor's Stamina is depleted, blocking will cost Health.  
+         - Blocking Projectiles (Spells & Arrows) costs Magicka, once an actor's Magicka is depleted, blocking projectiles will cost Health.  
+         - **Timed Blocks** can be achieved by pressing the block button within 0.3 seconds of being hit, timed blocks consume half as much stamina as normal blocks.  
+         - **Perfect Timed Blocks** can be achieved by pressing the block button within 0.15 seconds of being hit, perfect timed blocks will fully refill your stamina bar and stagger the attacker.  
+         - **Tackle** can be performed by pressing the block button during a Power Attack animation, tackle will grant 0.2 seconds of invulnerability after activated.  
  - [Elden Parry](https://www.nexusmods.com/skyrimspecialedition/mods/70240) allows you to parry attacks by pre-emptively bashing an enemy before they hit you. Light bashes will also no longer deal any damage or stagger your opponents, but they do cost stamina.
  - [POISE](https://www.nexusmods.com/skyrimspecialedition/mods/72653) and [Poisebreaker](https://www.nexusmods.com/skyrimspecialedition/mods/74032) combine to cover the core of the stagger and knockback system within the list. 
  - [Block Enchantments](https://www.nexusmods.com/skyrimspecialedition/mods/60833) and [Paulicus Poison Block](https://www.nexusmods.com/skyrimspecialedition/mods/51046) will improve the blocking experience by allowing the player (and NPCs) to block previously unblockable effects.
@@ -81,6 +87,16 @@ Continuing with a lightweight and balanced approach, these are some more mods yo
  - [Reliquary of Myth](https://www.nexusmods.com/skyrimspecialedition/mods/31612) and select [Zim's Immersive Artifacts](https://www.nexusmods.com/skyrimspecialedition/mods/9138) are used to overhaul the artifacts.
  - [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506) is the religion mod of choice for the list, granting the player new paths and powers.
 
+### Survival (Optional)
+
+For those who seek to make their gameplay a little more intense and/or immersive, Arisen includes an optional Survival Addition.
+- [SunHelm](https://www.nexusmods.com/skyrimspecialedition/mods/39414) was opted for over the Creation Club Survival Mode, due to being a relatively lightweight mod with a solid survival framework.
+     - **Key mechanics to note**:  
+         - Configurable via MCM.  
+         - You **must** sleep to level up if you activate SunHelm.  
+- [Harsher SunHelm Cold](https://www.nexusmods.com/skyrimspecialedition/mods/63548) makes the cold regions of Skyrim a bit more reflective of their true nature. By making the cold mechanics of SunHelm more dangerous, it is advised that you plan accordingly.
+- [SunHelm Auto Eat and Drink](https://www.nexusmods.com/skyrimspecialedition/mods/66772) is there for individuals who like playing Survival Mode for the realism and gameplay it creates, but don't enjoy the tedium of having to remember to eat and drink.
+
 ## Gameplay - Content
 > *I have been watching you, mortal. Most impressive.*
 
@@ -110,6 +126,7 @@ Arisen's "ideal" content progression is outlined in the ReadMe [here](https://gi
  - [Nordic Lore Integration - The Stone of Snow-Throat](https://www.nexusmods.com/skyrimspecialedition/mods/21250) explore the caverns beneath the Throat of the World and discover the a place of Nordic legend.
  - [Missives](https://www.nexusmods.com/skyrimspecialedition/mods/17576) and [Headhunter](https://www.nexusmods.com/skyrimspecialedition/mods/51847) overhauls the bounty system and adds onto the radiant questing system.
  - [Cheesemod](https://www.nexusmods.com/skyrimspecialedition/mods/36506), because who doesn't love some fine cheese?
+ - [Fists of Fury](https://www.nexusmods.com/skyrimspecialedition/mods/73835), inspired by the Witcher 3, offers some new brawl-related quests in Skyrim.
 
 ### Followers and NPCs
 
