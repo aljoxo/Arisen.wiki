@@ -110,7 +110,6 @@ Arisen's "ideal" content progression is outlined in the ReadMe [here](https://gi
  - [Nordic Lore Integration - The Stone of Snow-Throat](https://www.nexusmods.com/skyrimspecialedition/mods/21250) explore the caverns beneath the Throat of the World and discover the a place of Nordic legend.
  - [Missives](https://www.nexusmods.com/skyrimspecialedition/mods/17576) and [Headhunter](https://www.nexusmods.com/skyrimspecialedition/mods/51847) overhauls the bounty system and adds onto the radiant questing system.
  - [Cheesemod](https://www.nexusmods.com/skyrimspecialedition/mods/36506), because who doesn't love some fine cheese?
- - [Fists of Fury](https://www.nexusmods.com/skyrimspecialedition/mods/73835), inspired by the Witcher 3, offers some new brawl-related quests in Skyrim.
 
 ### Followers and NPCs
 
