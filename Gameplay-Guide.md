@@ -75,6 +75,7 @@ Arisen seeks to provide the player with lightweight systems from which to build 
  - [Scion](https://www.nexusmods.com/skyrimspecialedition/mods/41639) and [Manbeast](https://www.nexusmods.com/skyrimspecialedition/mods/44746) provide a minimalistic overhaul for Vampires and Werewolves.
  - [Forceful Tongue](https://www.nexusmods.com/skyrimspecialedition/mods/36276), [Sil Gahrot](https://www.nexusmods.com/skyrimspecialedition/mods/52007), and [True Teacher Durnehviir](https://www.nexusmods.com/skyrimspecialedition/mods/44969) improve the progression and learning of Shouts.
  - [Honed Metal](https://www.nexusmods.com/skyrimspecialedition/mods/61015) provides the player a new gold sink and a way to improve their gear without over investing into crafting trees.
+ - [Ish's Respec Mod](https://www.nexusmods.com/skyrimspecialedition/mods/1960) adds a potion to the game that allows you to respec your perk points. You can find them at Elgrim's Elixirs in Riften. 
 
 ### Magic, Artifacts, and the Arcane
 
