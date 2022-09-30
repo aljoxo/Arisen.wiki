@@ -1,1 +1,0 @@
-![](https://github.com/aljoxo/Arisen/blob/main/Media/Arisen_Banner_with_Logo.png?raw=true)
